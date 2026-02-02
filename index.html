@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Web Performance Practical</title>
+
+    <!-- Preload first image (optional but good practice) -->
+    <link rel="preload" as="image" href="/Img/1.webp">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background-image: url(/Img/background\ \(1\).jpg);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            font-family: Arial, sans-serif;
+        }
+
+        .heading {
+            text-align: center;
+            margin: 5px 0;
+        }
+
+        .bLine {
+            margin: 5px 0;
+            border: 1px solid lightblue;
+            width: 80vw;
+            height: 2vh;
+            background-color: lightblue;
+            border-radius:10px ;
+
+        }
+
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+            gap: 10px;
+            width: 80vw;
+            padding: 10px;
+            border-radius: 5px;
+            box-shadow: 0 0 0 3px rgba(0, 0, 0, 0.3);
+        }
+
+        .gall {
+            width:100;
+            height: 150px;
+            object-fit: cover;
+            border-radius: 5px;
+            will-change: transform;
+            contain: content;
+        }
+        h2{
+            text-align: center;
+
+        }
+
+        .table td{
+            border: 1px solid black;
+            padding: 10px;
+            text-align: center;
+            background-color: rgb(167, 164, 162);
+        }
+        .list{
+            padding: 5px;
+            border: 1px solid black;
+            align-items: center;
+        }
+        
+        .ani{
+            padding: 10px;
+            border: 2px solid black;
+            margin-bottom: 5px;
+            background-color: rgb(168, 191, 191);
+        }
+        .sca{
+            padding: 10px;
+            border: 2px solid black;
+            margin-bottom: 5px;
+            background-color: rgb(163, 163, 172);
+
+        }
+        .oth{
+       
+            padding: 10px;
+            border: 2px solid black;
+            margin-bottom: 5px;
+            background-color: rgb(200, 173, 173);
+        }
+        img{
+            height: 150px;
+            width: 300px;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="heading">
+        <h1>Image Gallery</h1>
+    </div>
+
+    <div class="bLine">
+
+    </div>
+    <div class="gallery">
+        <img src="/Img/1.webp" alt="gallery image 1" class="gall" load>
+        <img src="/Img/2.webp" alt="gallery image 2" class="gall" loading="lazy" decoding="async" >
+        <img src="/Img/3.webp" alt="gallery image 3" class="gall" loading="lazy" decoding="async" >
+        <img src="/Img/4.webp" alt="gallery image 4" class="gall" loading="lazy" decoding="async" >
+        <img src="/Img/5.webp" alt="gallery image 5" class="gall" loading="lazy" decoding="async" >
+        <img src="/Img/6.webp" alt="gallery image 6" class="gall" loading="lazy" decoding="async" >
+        <img src="/Img/7.webp" alt="gallery image 7" class="gall" loading="lazy" decoding="async" >
+        <img src="/Img/8.webp" alt="gallery image 8" class="gall" loading="lazy" decoding="async" >
+        <img src="/Img/9.webp" alt="gallery image 9" class="gall" loading="lazy" decoding="async" >
+        <img src="/Img/10.webp" alt="gallery image 10" class="gall" loading="lazy" decoding="async">
+        <img src="/Img/11.webp" alt="gallery image 11" class="gall" loading="lazy" decoding="async">
+        <img src="/Img/12.webp" alt="gallery image 12" class="gall" loading="lazy" decoding="async">
+        <img src="/Img/13.webp" alt="gallery image 13" class="gall"loading="lazy" decoding="async">
+        <img src="/Img/14.webp" alt="gallery image 14" class="gall" loading="lazy" decoding="async">
+        <img src="/Img/15.webp" alt="gallery image 15" class="gall" loading="lazy" decoding="async">
+        <img src="/Img/16.webp" alt="gallery image 16" class="gall" loading="lazy" decoding="async">
+    </div>
+    <div class="table">
+        <h2 class="cat">
+            Categories
+        </h2>
+        <table>
+            <tr >
+               <th>Animal
+               <th>Others</th>
+            </tr>
+            <tr>
+                <td><img src="/Img/16.webp" alt="gallery image 16" class="gall" loading="lazy" decoding="async"></td>
+                <td> <img src="/Img/1.webp" alt="gallery image 1" class="gall" loading="lazy" decoding="async" ></td>
+                <td><img src="/Img/3.webp" alt="gallery image 3" class="gall" loading="lazy" decoding="async" ></td>
+            
+            </tr>
+            <tr>
+                <td><img src="/Img/15.webp" alt="gallery image 15" class="gall" loading="lazy" decoding="async"></td>
+                <td><img src="/Img/6.webp" alt="gallery image 6" class="gall" loading="lazy" decoding="async" ></td>
+                <td><img src="/Img/4.webp" alt="gallery image 4" class="gall" loading="lazy" decoding="async" ></td>
+            </tr>
+            <tr>
+                <td><img src="/Img/13.webp" alt="gallery image 13" class="gall"loading="lazy" decoding="async"></td>
+                <td><img src="/Img/12.webp" alt="gallery image 12" class="gall" loading="lazy" decoding="async"></td>
+                <td><img src="/Img/5.webp" alt="gallery image 5" class="gall" loading="lazy" decoding="async" ></td>
+            </tr>    
+            <tr>
+                <td><img src="/Img/2.webp" alt="gallery image 2" class="gall" loading="lazy" decoding="async" ></td>
+                <td><img src="/Img/10.webp" alt="gallery image 10" class="gall" loading="lazy" decoding="async"></td>
+                <td><img src="/Img/8.webp" alt="gallery image 8" class="gall" loading="lazy" decoding="async"></td>
+            </tr> 
+              
+        </table>
+
+    </div>
+    <div class="list">
+        <ul class="animal">Animal
+            <li class="ani"><img src="/Img/16.webp" alt="gallery image 16" class="gall" loading="lazy" decoding="async"></li>
+            <li class="ani"><img src="/Img/15.webp" alt="gallery image 15" class="gall" loading="lazy" decoding="async"></li>
+            <li class="ani"><img src="/Img/13.webp" alt="gallery image 13" class="gall"loading="lazy" decoding="async"></li>
+            <li class="ani"><img src="/Img/2.webp" alt="gallery image 2" class="gall" loading="lazy" decoding="async" ></li>
+        </ul>
+        <hr>
+        <ul class="Landscape"> Landscape
+            <li class="sca"> <img src="/Img/1.webp" alt="gallery image 1" class="gall" loading="lazy" decoding="async" ></li>
+            <li class="sca"><img src="/Img/6.webp" alt="gallery image 6" class="gall" loading="lazy" decoding="async" ></li>
+            <li class="sca"><img src="/Img/12.webp" alt="gallery image 12" class="gall" loading="lazy" decoding="async"></li>
+            <li class="sca"><img src="/Img/10.webp" alt="gallery image 10" class="gall" loading="lazy" decoding="async"></li>
+        </ul>
+        <hr>
+        <ul class="Others"> Others
+            <li class="oth"><img src="/Img/3.webp" alt="gallery image 3" class="gall" loading="lazy" decoding="async" ></li>
+            <li class="oth"><img src="/Img/4.webp" alt="gallery image 4" class="gall" loading="lazy" decoding="async" ></li>
+            <li class="oth"><img src="/Img/5.webp" alt="gallery image 5" class="gall" loading="lazy" decoding="async" ></li>
+            <li class="oth"><img src="/Img/8.webp" alt="gallery image 8" class="gall" loading="lazy" decoding="async" ></li>
+        </ul>
+    </div>
+</body>
+</html>
